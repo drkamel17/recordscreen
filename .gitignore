@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+.freebuff/
+*.log
+.DS_Store
+Thumbs.db
+
+# Unrelated local folders
+record web/
+mo-antigravity/

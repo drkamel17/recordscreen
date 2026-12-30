@@ -1,0 +1,30 @@
+appId: com.kamelrec.app
+productName: KamelRec
+copyright: Copyright © 2026 KamelRec
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+extraResources:
+  - from: build/icon.png
+    to: icon.png
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.png
+portable:
+  artifactName: "${productName}-${version}-Portable.${ext}"
+  requestExecutionLevel: user
+nsis:
+  artifactName: "${productName}-Setup-${version}.${ext}"
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: KamelRec
